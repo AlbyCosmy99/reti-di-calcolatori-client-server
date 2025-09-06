@@ -1,5 +1,5 @@
 # 🖧 Client-Server Socket Programming (C)  
-Project for practicing for the **Computer Networks** exam  
+FIle written to practice for the **Computer Networks** exam  
 
 This repository contains two C programs (`client.c` and `server.c`) that implement a basic **client-server architecture** using TCP sockets.  
 The goal is to simulate simple HTTP-like requests/responses and practice with **socket programming**, **request parsing**, and **connection management**.
